@@ -67,6 +67,9 @@ class Login extends Component {
               error.response.data.message) ||
             error.message ||
             error.toString();
+            console.error("ESTE LOGIN NO VA A FUNCIONAR YA QUE UTILIZA UNA BASE DA DATOS MYSQL");
+            console.info("ALUMNO: VAZQUEZ HERNANDEZ JESUS PARCIAL 2");
+            console.log("Consulta la configuración del proyecto en https://www.youtube.com/watch?v=tNcWX9qPcCM");
 
           this.setState({
             loading: false,
@@ -82,6 +85,9 @@ class Login extends Component {
   }
 
   render() {
+    console.error("ESTE LOGIN NO VA A FUNCIONAR YA QUE UTILIZA UNA BASE DA DATOS MYSQL");
+    console.info("ALUMNO: VAZQUEZ HERNANDEZ JESUS PARCIAL 2");
+    console.log("Consulta la configuración del proyecto en https://www.youtube.com/watch?v=tNcWX9qPcCM");
     return (
       <div className="col-md-12">
         <div className="card card-container">
